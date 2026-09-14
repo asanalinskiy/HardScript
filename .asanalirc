@@ -1,1 +1,7 @@
-{"name":"HardScript","author":"itsAsanali","language":"python","license":"none","encoding":"UTF-8"}
+{
+    "name": "HardScript",
+    "author": "asanaIi",
+    "language": "python",
+    "license": "none",
+    "encoding": "UTF-8"
+}
